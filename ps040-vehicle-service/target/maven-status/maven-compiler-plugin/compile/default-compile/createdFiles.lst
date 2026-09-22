@@ -1,0 +1,10 @@
+com\ps040\vehicle\repository\VehicleRepository.class
+com\ps040\vehicle\controller\VehicleController.class
+com\ps040\vehicle\entity\VehicleStatus.class
+com\ps040\vehicle\entity\Vehicle.class
+com\ps040\vehicle\exception\GlobalExceptionHandler.class
+com\ps040\vehicle\service\VehicleService.class
+com\ps040\vehicle\dto\VehicleRequest.class
+com\ps040\vehicle\VehicleServiceApplication.class
+com\ps040\vehicle\config\SecurityConfig.class
+com\ps040\vehicle\config\SecurityConfig$JwtFilter.class
