@@ -1,0 +1,8 @@
+C:\Users\sumas\Desktop\SOA\PS040-Fleet-Management\ps040-telemetry-service\src\main\java\com\ps040\telemetry\config\SecurityConfig.java
+C:\Users\sumas\Desktop\SOA\PS040-Fleet-Management\ps040-telemetry-service\src\main\java\com\ps040\telemetry\controller\TelemetryController.java
+C:\Users\sumas\Desktop\SOA\PS040-Fleet-Management\ps040-telemetry-service\src\main\java\com\ps040\telemetry\dto\TelemetryRequest.java
+C:\Users\sumas\Desktop\SOA\PS040-Fleet-Management\ps040-telemetry-service\src\main\java\com\ps040\telemetry\entity\Telemetry.java
+C:\Users\sumas\Desktop\SOA\PS040-Fleet-Management\ps040-telemetry-service\src\main\java\com\ps040\telemetry\exception\GlobalExceptionHandler.java
+C:\Users\sumas\Desktop\SOA\PS040-Fleet-Management\ps040-telemetry-service\src\main\java\com\ps040\telemetry\repository\TelemetryRepository.java
+C:\Users\sumas\Desktop\SOA\PS040-Fleet-Management\ps040-telemetry-service\src\main\java\com\ps040\telemetry\service\TelemetryService.java
+C:\Users\sumas\Desktop\SOA\PS040-Fleet-Management\ps040-telemetry-service\src\main\java\com\ps040\telemetry\TelemetryServiceApplication.java

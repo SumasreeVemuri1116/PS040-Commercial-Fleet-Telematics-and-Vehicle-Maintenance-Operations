@@ -1,0 +1,35 @@
+server:
+  port: 8080
+spring:
+  application:
+    name: API-GATEWAY
+  cloud:
+    gateway:
+      globalcors:
+        cors-configurations:
+          '[/**]':
+            allowedOrigins: "*"
+            allowedMethods: "*"
+            allowedHeaders: "*"
+      routes:
+        - id: auth-service
+          uri: lb://AUTH-SERVICE
+          predicates: [Path=/api/auth/**]
+        - id: vehicle-service
+          uri: lb://VEHICLE-SERVICE
+          predicates: [Path=/api/vehicles/**]
+        - id: maintenance-service
+          uri: lb://MAINTENANCE-SERVICE
+          predicates: [Path=/api/maintenance/**]
+        - id: telemetry-service
+          uri: lb://TELEMETRY-SERVICE
+          predicates: [Path=/api/telemetry/**]
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,gateway
