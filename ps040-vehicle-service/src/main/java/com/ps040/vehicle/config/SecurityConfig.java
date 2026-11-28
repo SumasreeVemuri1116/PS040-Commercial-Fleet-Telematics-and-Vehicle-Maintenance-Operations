@@ -93,8 +93,10 @@ public class SecurityConfig {
                             .getPayload();
 
                     String username = claims.getSubject();
-
                     String role = claims.get("role", String.class);
+
+                    System.out.println("JWT USER: " + username);
+                    System.out.println("JWT ROLE: " + role);
 
                     if (role != null) {
 
@@ -108,14 +110,15 @@ public class SecurityConfig {
                                         List.of(authority)
                                 );
 
-                        org.springframework.security.core.context
-                                .SecurityContextHolder
+                        org.springframework.security.core.context.SecurityContextHolder
                                 .getContext()
                                 .setAuthentication(authentication);
+
+                        System.out.println("JWT AUTHENTICATION SET SUCCESSFULLY");
                     }
 
                 } catch (JwtException e) {
-                    // Invalid JWT - request will remain unauthenticated
+                    System.out.println("JWT ERROR: " + e.getMessage());
                 }
             }
 
